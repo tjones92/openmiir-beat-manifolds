@@ -1,0 +1,120 @@
+{
+  "status": "FROZEN 2026-11-26 at the Phase 1 checkpoint (pipeline lp/laplacian/pca/all, three statistical changes, S01 and S02 kept; all approved by the user)",
+  "data": {
+    "subject": "P01",
+    "condition": "1 (perception)",
+    "stimuli": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12,
+      13,
+      14,
+      21,
+      22,
+      23,
+      24
+    ],
+    "beat_grids": "experiment_5b/beat_grids/Sxx.csv built from ../Midi hand maps (S13 half-note map plus midpoints)",
+    "trials": 59,
+    "excluded_trials": [
+      {
+        "stimulus": 12,
+        "trial": 1,
+        "reason": "10 s filter padding runs off the start of the recording"
+      }
+    ],
+    "cycles": "every music beat after the first, up to the boundary beat (1707 cycles)",
+    "phase_bins": 24,
+    "stimulus_decision": "S01 and S02 kept: their automated onset-check failures come from the sung recordings, not the hand maps (PHASE1.md, Beat grids)"
+  },
+  "pipeline": {
+    "proposed": {
+      "band": "lp (0.5-30 Hz FIR, then MNE default FIR low-pass at 8 Hz)",
+      "reference": "laplacian (MNE spherical-spline CSD, defaults, 61 channels)",
+      "fit": "pca (top-2 PCs of the training-half beat-phase average)",
+      "pool": "all stimuli"
+    },
+    "alternative": "bb/laplacian/pca/all (within noise of the proposal)",
+    "chosen": {
+      "band": "lp",
+      "reference": "laplacian",
+      "fit": "pca",
+      "pool": "all",
+      "approved": "2026-11-26 by the user at the Phase 1 checkpoint, together with the three statistical changes (held-out area, trial sign-flip area test, fundamental-rate jPCA)"
+    }
+  },
+  "sensitivity_of_proposed": {
+    "separated_ring_A80_uv_rms": 0.66,
+    "minor_semi_axis_A80_uv": 0.7,
+    "decoding_only_detects_from_uv": 0.5,
+    "medial_ring_detected_at_4uv": 0.6,
+    "false_positive_ring_no_ring": "1/100",
+    "line_called_ring": "0/60",
+    "erp_2uv_called_ring": "4/20"
+  },
+  "split": "fixed: half = (trial position within stimulus + stimulus index) mod 2; both directions (fit on 0 test on 1, fit on 1 test on 0)",
+  "measures": {
+    "area": "held-out signed loop area in the training plane, oriented by the training loop; leave-one-out U-statistic over held-out trials",
+    "decoding": "held-out beat-phase decoding, nearest point on the training loop, mean cos(error) weighted by cycles"
+  },
+  "tests": {
+    "area": "one-sided sign-flip test on per-trial influence terms psi_i = 2 [a_i - area(mean of the other held-out trials)], 10000 flips (2000 in the Phase 1 sweeps)",
+    "decoding": "one-sided against trial-offset rotations (1000 draws) and multichannel Fourier surrogates (1000 draws, 0-40 Hz bb / 0-12 Hz lp)"
+  },
+  "alpha": 0.05,
+  "rule": {
+    "ring present": "area p <= 0.05 AND decoding p <= 0.05 against BOTH nulls, in BOTH split directions (6 p-values, all <= 0.05)",
+    "beat-locked structure, no ring": "decoding passes both nulls in both directions, area does not",
+    "nothing beat-locked detected": "decoding fails in either direction",
+    "null statement": "if no ring: 'no beat-locked loop with a scalp minor semi-axis above about 0.7 uV; for a round loop, nothing above 0.66 uV RMS radius'. If nothing beat-locked: 'nothing beat-locked above about 0.5 uV'. Numbers from the Phase 1 detail curves of the frozen pipeline (PHASE1.md)."
+  },
+  "reported_not_decisive": [
+    "radius / Fourier floor",
+    "axis ratio",
+    "scale-free winding consistency",
+    "rotation index",
+    "per tempo group results"
+  ],
+  "interpretation_limit": "In perception, a pass does not separate an internal clock from sound-evoked responses (Phase 3).",
+  "phase2_draws": {
+    "offset": 1000,
+    "fourier": 1000,
+    "area_signflips": 10000
+  },
+  "fourier_fmax_hz": 12.0,
+  "files": {
+    "phase1/perception_states.npz": "08d4f5eff4faff7fd11be0b699f995038938a00c483d49f5d0e4a82992d331a5",
+    "config.json": "5f4b6ec196936d77523823d97059d97f7ff13132581a61c71a9b8aa66a02246e",
+    "stimuli.py": "ed010604a5f32f8823daee8db6c58cc798c3d167650938c6828d725629b13d22",
+    "phase1_core.py": "4869f32f568cbfc6215d24b884490718f9d581aff973c6e7b1e9d341bb767781",
+    "phase1_sensitivity.py": "b289ef887158c6aa449a3f2ea97033c2b10599f421b39c27e12042c7e19e63bd",
+    "phase2_run.py": "a2e5d4812a27afa53290fb8215b5aacef7721a86a104e9ef26a4b77eaa458d8d",
+    "beat_grids/S01.csv": "2d136a0dad3906354b4b38c65e580b1330fff74ae5c5a20aa67753fe910396f4",
+    "beat_grids/S02.csv": "d282c756bdfe1b2a08a86f5a58478a73247734f49eaa7020363806a3933039d0",
+    "beat_grids/S03.csv": "a532fbd8e3de65175eed51a8fec1c17ef8cd4311ce9446a52fa0df7a20a4c500",
+    "beat_grids/S04.csv": "6b804852e94ed3c68b3c0fa9bce525b8f322acf3d30eef186590b84723d831c7",
+    "beat_grids/S11.csv": "78d56b35d0cbe2b2c23863a9c278d1f50cbe107bc62ef02990f2ea5f1a44cdd4",
+    "beat_grids/S12.csv": "be6efa281807b4ed8abbad3ab4c81833a9d72b911596e86b09a90428a4a96d06",
+    "beat_grids/S13.csv": "b2c3e464c1906f56654ad70471b8a7a1c88e9ee5656c03b82cdc9834ded62e74",
+    "beat_grids/S14.csv": "b552cef8a1298073dc1cce083aaf2162a1f072721dda0d6e43a6bac701d35456",
+    "beat_grids/S21.csv": "6ceb5d3982ae9e228aea89ad8890e34b231534bf7aafbab93853f23f74bf9455",
+    "beat_grids/S22.csv": "51e21647632ec9e8961fc68610190bcbd82394ebb95740ab5855e94c1d6ecdfa",
+    "beat_grids/S23.csv": "4b736b12b3d009e3fbe5133565dcd0a4afb6eede986fb4ea32adb92140ae958a",
+    "beat_grids/S24.csv": "5a02d63b352890c5e4bdf68dd1a38786a9bd0bfa4dd6fe6c5dd159ef9c920888",
+    "../Midi/S01 - Chim Chim Cheree lyrics.mid": "6fb8981bf261f4fa516b8ac2146bdcd893a5a67468f3aef187262a45e348ea55",
+    "../Midi/S02 - Take Me Out to the Ballgame lyrics.mid": "b0d4f5a3fe6758c271bba00aca82b31f4bd98ac8920c13658bee67956449f1ef",
+    "../Midi/S03 - Jingle Bells lyrics.mid": "4898c9b32c8dd88f22861b2748192137a35400afdae0dbe28e908cb52ec5506f",
+    "../Midi/S04 - Mary Had a Little Lamb lyrics.mid": "6ae072a5eabc660f2718d35f85b5b2421d1d2309a436353e8d220e09aed08250",
+    "../Midi/S11 - Chim Chim Cheree no lyrics.mid": "058f915623152790be149b5f8bed7d071c7d764903f500f25ab20aa9dc72fec0",
+    "../Midi/S12 - Take Me Out to the Ballgame no lyrics.mid": "b6b80bac1dfd1cb00dac64ec995fbf5ce1391f470a7ddf8f9ecb6c997a14d188",
+    "../Midi/S13 - Jingle Bells no lyrics.mid": "6306e069146acaad7bba7841d819cc41789de7a099d07af237e484670432db2a",
+    "../Midi/S14 - Mary Had A Little Lamb no lyrics.mid": "a7c40813f95df19e78467eae19f6f55de9bbc66876dea9cb4ae5c0b1656b91ba",
+    "../Midi/S21 - Emperor Waltz.mid": "cbda8d286134f4738c6f221c1a7642b154795aa31dcc70962d8b78e1c764fa99",
+    "../Midi/S22 - Harry Potter Theme.mid": "bdc2de6392783c2554fe710e23e4b5a589bbea2b07849323a2981e714ab8796d",
+    "../Midi/S23 - Star Wars.mid": "590e706fffe2e540b9e1e5778cd433550092f0e1743564216431c0786467caed",
+    "../Midi/S24 - Eine kleine Nachtmusic.mid": "04557ea55a7eda42dbe71dc39b2ba3bfd63eedc9036de3ce305300a39ec42052"
+  }
+}

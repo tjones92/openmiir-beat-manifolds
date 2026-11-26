@@ -1,0 +1,45 @@
+{
+  "event_audit": {
+    "1": {
+      "trials": 60,
+      "anchor": "audio onset 1000",
+      "follow_gap_s": [
+        0.0098,
+        0.0156
+      ]
+    },
+    "2": {
+      "trials": 60,
+      "anchor": "audio onset 1000",
+      "follow_gap_s": [
+        0.0098,
+        0.0137
+      ]
+    },
+    "3": {
+      "trials": 60,
+      "anchor": "trigger 13",
+      "follow_gap_s": [
+        9.5781,
+        18.1094
+      ]
+    },
+    "4": {
+      "trials": 60,
+      "anchor": "trigger 14",
+      "follow_gap_s": [
+        0.0801,
+        0.0859
+      ]
+    }
+  },
+  "regression_5a": {
+    "max_abs_diff_uv": 1.0819789508786926e-11,
+    "channels_identical": true,
+    "anchors_identical": true
+  },
+  "extraction": {
+    "windows": 24,
+    "ok": 23
+  }
+}

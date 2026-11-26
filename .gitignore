@@ -1,0 +1,19 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Raw EEG and stimulus audio: OpenMIIR data/stimuli are obtained from the dataset itself (see README)
+data/
+audio/
+downloads/
+*.fif
+*.wav
+
+# Large intermediate state arrays (regenerable; >20 MB each)
+experiment_5b/phase1/perception_states.npz
+experiment_5b/exploratory/states/*.npz
+experiment_5a/results/recurrence.npz
+experiment_5a/results/surrogate_example/recurrence.npz
+experiment_5a/results/positive_control/examples.npz
+experiment_5a/results/states.npz

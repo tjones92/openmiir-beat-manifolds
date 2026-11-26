@@ -1,0 +1,123 @@
+{
+  "subject": "P01",
+  "stimulus_version": "v1",
+  "openmiir_root": "../../OpenMiir/sstober-openmiir-daf0bbf",
+  "raw": "../data/P01-raw.fif",
+  "ica": "../data/P01-ocular-ica.fif",
+  "ica_exclude": [
+    0,
+    1
+  ],
+  "filter_hz": [
+    0.5,
+    30
+  ],
+  "padding_s": 10,
+  "midi_beat_maps": {
+    "1": {
+      "file": "../Midi/S01 - Chim Chim Cheree lyrics.mid",
+      "beats_per_quarter": 1
+    },
+    "2": {
+      "file": "../Midi/S02 - Take Me Out to the Ballgame lyrics.mid",
+      "beats_per_quarter": 1
+    },
+    "3": {
+      "file": "../Midi/S03 - Jingle Bells lyrics.mid",
+      "beats_per_quarter": 1
+    },
+    "4": {
+      "file": "../Midi/S04 - Mary Had a Little Lamb lyrics.mid",
+      "beats_per_quarter": 1
+    },
+    "11": {
+      "file": "../Midi/S11 - Chim Chim Cheree no lyrics.mid",
+      "beats_per_quarter": 1
+    },
+    "12": {
+      "file": "../Midi/S12 - Take Me Out to the Ballgame no lyrics.mid",
+      "beats_per_quarter": 1
+    },
+    "13": {
+      "file": "../Midi/S13 - Jingle Bells no lyrics.mid",
+      "beats_per_quarter": 2
+    },
+    "14": {
+      "file": "../Midi/S14 - Mary Had A Little Lamb no lyrics.mid",
+      "beats_per_quarter": 1
+    },
+    "21": {
+      "file": "../Midi/S21 - Emperor Waltz.mid",
+      "beats_per_quarter": 1
+    },
+    "22": {
+      "file": "../Midi/S22 - Harry Potter Theme.mid",
+      "beats_per_quarter": 1
+    },
+    "23": {
+      "file": "../Midi/S23 - Star Wars.mid",
+      "beats_per_quarter": 1
+    },
+    "24": {
+      "file": "../Midi/S24 - Eine kleine Nachtmusic.mid",
+      "beats_per_quarter": 1
+    }
+  },
+  "reference_grid_5a": "../beat_grids/S23.csv",
+  "reference_states_5a": "../experiment_5a/results/states.npz",
+  "onset": {
+    "stft_n": 1024,
+    "stft_hop": 256,
+    "peak_height": 0.25,
+    "peak_spacing_s": 0.05,
+    "click_flux_lag_s": 0.012
+  },
+  "checks": {
+    "tempo_tolerance": 0.03,
+    "lag_mad_max_ms": 12,
+    "within_30ms_min": 0.75,
+    "phase_steps": 12,
+    "match_window_s": 0.1
+  },
+  "phase1": {
+    "stimuli": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12,
+      13,
+      14,
+      21,
+      22,
+      23,
+      24
+    ],
+    "lowpass_hz": 8.0,
+    "margin_s": 1.0,
+    "tempo_groups": {
+      "104-139 bpm": [
+        23,
+        24
+      ],
+      "158-167 bpm": [
+        4,
+        14,
+        22
+      ],
+      "174-188 bpm": [
+        2,
+        12,
+        21
+      ],
+      "198-212 bpm": [
+        1,
+        3,
+        11,
+        13
+      ]
+    },
+    "split": "trial position + stimulus index parity (half = (pos + j) % 2)"
+  }
+}

@@ -1,0 +1,21 @@
+beat_index,time_s,is_music,is_boundary,verified,annotation_source
+0,0.0,0,0,0,midi:notes.mid; audio-offset=0.000000s
+1,0.576923,0,0,0,midi:notes.mid; audio-offset=0.000000s
+2,1.153846,0,0,0,midi:notes.mid; audio-offset=0.000000s
+3,1.730769,0,0,0,midi:notes.mid; audio-offset=0.000000s
+4,2.307692,1,0,0,midi:notes.mid; audio-offset=0.000000s
+5,2.894615,1,0,0,midi:notes.mid; audio-offset=0.000000s
+6,3.478204,1,0,0,midi:notes.mid; audio-offset=0.000000s
+7,4.061793,1,0,0,midi:notes.mid; audio-offset=0.000000s
+8,4.645382,1,0,0,midi:notes.mid; audio-offset=0.000000s
+9,5.227304,1,0,0,midi:notes.mid; audio-offset=0.000000s
+10,5.809226,1,0,0,midi:notes.mid; audio-offset=0.000000s
+11,6.382815,1,0,0,midi:notes.mid; audio-offset=0.000000s
+12,6.956404,1,0,0,midi:notes.mid; audio-offset=0.000000s
+13,7.529993,1,0,0,midi:notes.mid; audio-offset=0.000000s
+14,8.106915,1,0,0,midi:notes.mid; audio-offset=0.000000s
+15,8.680504,1,0,0,midi:notes.mid; audio-offset=0.000000s
+16,9.254093,1,0,0,midi:notes.mid; audio-offset=0.000000s
+17,9.827682,1,0,0,midi:notes.mid; audio-offset=0.000000s
+18,10.384605,1,0,0,midi:notes.mid; audio-offset=0.000000s
+19,10.961528,0,1,0,midi:notes.mid; audio-offset=0.000000s

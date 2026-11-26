@@ -1,0 +1,42 @@
+{
+  "linearity": {
+    "trial": 1,
+    "planted_rms_uv": 8,
+    "reextraction_vs_saved_max_abs_uv": 8.876899215692902e-12,
+    "superposition_max_abs_error_uv": 1.3960638201027109e-11,
+    "planted_peak_uv": 4.633715279829111
+  },
+  "anchor": {
+    "real_uv": 4.82331423649015,
+    "fourier_floor_median_uv": 4.098748827595921,
+    "fourier_floor_max_uv": 5.399254004362013
+  },
+  "amplitudes_uv": [
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "seeds": 5,
+  "fourier_draws": 40,
+  "offset_draws": 200,
+  "medial_sources": 16,
+  "head_model": {
+    "type": "4-shell sphere, MNE defaults",
+    "r0_m": [
+      1.2120948562123632e-17,
+      5.204170427930421e-18,
+      0.040148734865366444
+    ],
+    "radius_m": 0.09500000000000001,
+    "montage": "biosemi64",
+    "reference": "average (planted signal only)"
+  },
+  "mne": "1.13.2"
+}

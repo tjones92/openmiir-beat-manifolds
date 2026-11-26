@@ -1,0 +1,38 @@
+59 trials, 1707 cycles; inputs ready (3 s)
+  Fourier draws 100/1000 (7 s)
+  Fourier draws 200/1000 (9 s)
+  Fourier draws 300/1000 (10 s)
+  Fourier draws 400/1000 (12 s)
+  Fourier draws 500/1000 (14 s)
+  Fourier draws 600/1000 (16 s)
+  Fourier draws 700/1000 (17 s)
+  Fourier draws 800/1000 (19 s)
+  Fourier draws 900/1000 (20 s)
+  Fourier draws 1000/1000 (22 s)
+{
+ "outcome": "nothing beat-locked detected",
+ "p_values": {
+  "area_signflip": [
+   0.3742625737426257,
+   0.2632736726327367
+  ],
+  "decoding_offset": [
+   0.007992007992007992,
+   0.07492507492507493
+  ],
+  "decoding_fourier": [
+   0.007992007992007992,
+   0.07992007992007992
+  ]
+ },
+ "decisive": {
+  "area": [
+   0.011869058282444632,
+   0.03882788169322847
+  ],
+  "decoding": [
+   0.1896910718614518,
+   0.09834867057139987
+  ]
+ }
+}

@@ -1,0 +1,109 @@
+pipeline,kind,erp,amp,area+decoding,area(nulls)+decoding,winding+decoding,decoding only
+bb/laplacian/pca/all,ERP only,0.5,0.0,0.0,0.0,0.0,0.1
+bb/laplacian/pca/all,ERP only,1.0,0.0,0.0,0.1,0.05,0.6
+bb/laplacian/pca/all,ERP only,2.0,0.0,0.1,0.35,0.2,1.0
+bb/laplacian/pca/all,Line,0.0,2.0,0.0,0.2,0.15,1.0
+bb/laplacian/pca/all,Line,0.0,4.0,0.0,0.2,0.15,1.0
+bb/laplacian/pca/all,Line,0.0,8.0,0.0,0.2,0.15,1.0
+bb/laplacian/pca/all,Medial,0.0,0.125,0.0,0.0,0.0,0.05
+bb/laplacian/pca/all,Medial,0.0,0.25,0.0,0.05,0.0,0.25
+bb/laplacian/pca/all,Medial,0.0,0.375,0.0,0.1,0.05,0.7
+bb/laplacian/pca/all,Medial,0.0,0.5,0.1,0.25,0.15,0.95
+bb/laplacian/pca/all,Medial,0.0,0.75,0.2,0.4,0.3,1.0
+bb/laplacian/pca/all,Medial,0.0,1.0,0.3,0.4,0.3,1.0
+bb/laplacian/pca/all,Medial,0.0,1.5,0.3,0.45,0.4,1.0
+bb/laplacian/pca/all,Medial,0.0,2.0,0.35,0.6,0.5,1.0
+bb/laplacian/pca/all,Medial,0.0,3.0,0.5,0.8,0.6,1.0
+bb/laplacian/pca/all,Medial,0.0,4.0,0.55,0.9,0.75,1.0
+bb/laplacian/pca/all,None,0.0,0.0,0.0,0.0,0.0,0.0
+bb/laplacian/pca/all,Separated,0.0,0.125,0.0,0.0,0.0,0.05
+bb/laplacian/pca/all,Separated,0.0,0.25,0.0,0.05,0.05,0.2
+bb/laplacian/pca/all,Separated,0.0,0.375,0.0,0.25,0.2,0.75
+bb/laplacian/pca/all,Separated,0.0,0.5,0.25,0.7,0.5,1.0
+bb/laplacian/pca/all,Separated,0.0,0.75,1.0,1.0,1.0,1.0
+bb/laplacian/pca/all,Separated,0.0,1.0,1.0,1.0,1.0,1.0
+bb/laplacian/pca/all,Separated,0.0,1.5,1.0,1.0,1.0,1.0
+bb/laplacian/pca/all,Separated,0.0,2.0,1.0,1.0,1.0,1.0
+bb/laplacian/pca/all,Separated,0.0,3.0,1.0,1.0,1.0,1.0
+bb/laplacian/pca/all,Separated,0.0,4.0,1.0,1.0,0.55,1.0
+lp/average/pca/all,ERP only,0.5,0.0,0.0,0.05,0.0,0.1
+lp/average/pca/all,ERP only,1.0,0.0,0.0,0.25,0.0,0.65
+lp/average/pca/all,ERP only,2.0,0.0,0.15,0.75,0.0,1.0
+lp/average/pca/all,Line,0.0,2.0,0.0,0.45,0.2,1.0
+lp/average/pca/all,Line,0.0,4.0,0.0,0.45,0.15,1.0
+lp/average/pca/all,Line,0.0,8.0,0.0,0.5,0.0,1.0
+lp/average/pca/all,Medial,0.0,0.125,0.0,0.0,0.0,0.05
+lp/average/pca/all,Medial,0.0,0.25,0.0,0.05,0.0,0.15
+lp/average/pca/all,Medial,0.0,0.375,0.0,0.15,0.0,0.3
+lp/average/pca/all,Medial,0.0,0.5,0.0,0.25,0.05,0.7
+lp/average/pca/all,Medial,0.0,0.75,0.1,0.4,0.2,1.0
+lp/average/pca/all,Medial,0.0,1.0,0.2,0.45,0.3,1.0
+lp/average/pca/all,Medial,0.0,1.5,0.25,0.6,0.35,1.0
+lp/average/pca/all,Medial,0.0,2.0,0.4,0.65,0.3,1.0
+lp/average/pca/all,Medial,0.0,3.0,0.4,0.75,0.1,1.0
+lp/average/pca/all,Medial,0.0,4.0,0.45,0.8,0.0,1.0
+lp/average/pca/all,None,0.0,0.0,0.0,0.0,0.0,0.0
+lp/average/pca/all,Separated,0.0,0.125,0.0,0.0,0.0,0.05
+lp/average/pca/all,Separated,0.0,0.25,0.0,0.0,0.0,0.1
+lp/average/pca/all,Separated,0.0,0.375,0.0,0.15,0.05,0.4
+lp/average/pca/all,Separated,0.0,0.5,0.05,0.65,0.35,0.8
+lp/average/pca/all,Separated,0.0,0.75,0.65,0.95,0.55,1.0
+lp/average/pca/all,Separated,0.0,1.0,0.95,1.0,0.8,1.0
+lp/average/pca/all,Separated,0.0,1.5,1.0,1.0,0.95,1.0
+lp/average/pca/all,Separated,0.0,2.0,1.0,1.0,0.0,1.0
+lp/average/pca/all,Separated,0.0,3.0,1.0,1.0,0.0,1.0
+lp/average/pca/all,Separated,0.0,4.0,1.0,1.0,0.0,1.0
+lp/laplacian/jpca/all,ERP only,0.5,0.0,0.0,0.05,0.05,0.15
+lp/laplacian/jpca/all,ERP only,1.0,0.0,0.0,0.15,0.0,0.5
+lp/laplacian/jpca/all,ERP only,2.0,0.0,0.05,0.15,0.0,0.35
+lp/laplacian/jpca/all,Line,0.0,2.0,0.0,0.0,0.0,0.15
+lp/laplacian/jpca/all,Line,0.0,4.0,0.0,0.0,0.0,0.0
+lp/laplacian/jpca/all,Line,0.0,8.0,0.0,0.0,0.0,0.0
+lp/laplacian/jpca/all,Medial,0.0,0.125,0.0,0.05,0.0,0.05
+lp/laplacian/jpca/all,Medial,0.0,0.25,0.0,0.1,0.0,0.2
+lp/laplacian/jpca/all,Medial,0.0,0.375,0.05,0.25,0.1,0.5
+lp/laplacian/jpca/all,Medial,0.0,0.5,0.15,0.35,0.25,0.9
+lp/laplacian/jpca/all,Medial,0.0,0.75,0.2,0.4,0.3,0.9
+lp/laplacian/jpca/all,Medial,0.0,1.0,0.2,0.4,0.25,0.8
+lp/laplacian/jpca/all,Medial,0.0,1.5,0.25,0.3,0.15,0.55
+lp/laplacian/jpca/all,Medial,0.0,2.0,0.3,0.35,0.05,0.5
+lp/laplacian/jpca/all,Medial,0.0,3.0,0.3,0.3,0.0,0.3
+lp/laplacian/jpca/all,Medial,0.0,4.0,0.3,0.3,0.0,0.3
+lp/laplacian/jpca/all,None,0.0,0.0,0.0,0.0,0.0,0.01
+lp/laplacian/jpca/all,Separated,0.0,0.125,0.0,0.05,0.0,0.05
+lp/laplacian/jpca/all,Separated,0.0,0.25,0.0,0.05,0.05,0.2
+lp/laplacian/jpca/all,Separated,0.0,0.375,0.1,0.45,0.2,0.7
+lp/laplacian/jpca/all,Separated,0.0,0.5,0.4,0.9,0.5,1.0
+lp/laplacian/jpca/all,Separated,0.0,0.75,1.0,1.0,0.95,1.0
+lp/laplacian/jpca/all,Separated,0.0,1.0,1.0,1.0,0.9,1.0
+lp/laplacian/jpca/all,Separated,0.0,1.5,1.0,1.0,0.15,1.0
+lp/laplacian/jpca/all,Separated,0.0,2.0,1.0,1.0,0.0,1.0
+lp/laplacian/jpca/all,Separated,0.0,3.0,1.0,1.0,0.0,1.0
+lp/laplacian/jpca/all,Separated,0.0,4.0,1.0,1.0,0.0,1.0
+lp/laplacian/pca/all,ERP only,0.5,0.0,0.0,0.05,0.0,0.2
+lp/laplacian/pca/all,ERP only,1.0,0.0,0.0,0.1,0.0,0.7
+lp/laplacian/pca/all,ERP only,2.0,0.0,0.2,0.5,0.0,1.0
+lp/laplacian/pca/all,Line,0.0,2.0,0.0,0.2,0.1,1.0
+lp/laplacian/pca/all,Line,0.0,4.0,0.0,0.2,0.1,1.0
+lp/laplacian/pca/all,Line,0.0,8.0,0.0,0.2,0.0,1.0
+lp/laplacian/pca/all,Medial,0.0,0.125,0.0,0.05,0.0,0.05
+lp/laplacian/pca/all,Medial,0.0,0.25,0.0,0.1,0.0,0.25
+lp/laplacian/pca/all,Medial,0.0,0.375,0.05,0.25,0.05,0.6
+lp/laplacian/pca/all,Medial,0.0,0.5,0.15,0.3,0.15,0.95
+lp/laplacian/pca/all,Medial,0.0,0.75,0.25,0.35,0.3,1.0
+lp/laplacian/pca/all,Medial,0.0,1.0,0.25,0.4,0.3,1.0
+lp/laplacian/pca/all,Medial,0.0,1.5,0.3,0.5,0.3,1.0
+lp/laplacian/pca/all,Medial,0.0,2.0,0.35,0.6,0.25,1.0
+lp/laplacian/pca/all,Medial,0.0,3.0,0.55,0.85,0.15,1.0
+lp/laplacian/pca/all,Medial,0.0,4.0,0.6,0.9,0.05,1.0
+lp/laplacian/pca/all,None,0.0,0.0,0.01,0.01,0.0,0.02
+lp/laplacian/pca/all,Separated,0.0,0.125,0.0,0.05,0.0,0.05
+lp/laplacian/pca/all,Separated,0.0,0.25,0.0,0.05,0.05,0.3
+lp/laplacian/pca/all,Separated,0.0,0.375,0.1,0.4,0.15,0.75
+lp/laplacian/pca/all,Separated,0.0,0.5,0.4,0.95,0.5,1.0
+lp/laplacian/pca/all,Separated,0.0,0.75,1.0,1.0,0.95,1.0
+lp/laplacian/pca/all,Separated,0.0,1.0,1.0,1.0,1.0,1.0
+lp/laplacian/pca/all,Separated,0.0,1.5,1.0,1.0,0.15,1.0
+lp/laplacian/pca/all,Separated,0.0,2.0,1.0,1.0,0.0,1.0
+lp/laplacian/pca/all,Separated,0.0,3.0,1.0,1.0,0.0,1.0
+lp/laplacian/pca/all,Separated,0.0,4.0,1.0,1.0,0.0,1.0

@@ -1,0 +1,57 @@
+=== extract P11
+P11: ICA 36 components, exclude [0, 7] (210 s)
+P11: 59 trials, 1 skipped (3.7 min)
+=== extract P12
+P12: ICA 41 components, exclude [0, 4] (131 s)
+P12: 59 trials, 1 skipped (2.4 min)
+=== extract P13
+P13: ICA 42 components, exclude [0, 3] (172 s)
+P13: 59 trials, 1 skipped (3.1 min)
+=== extract P14
+P14: ICA 28 components, exclude [0, 2] (127 s)
+P14: 59 trials, 1 skipped (2.3 min)
+=== tempo P09
+P09: 59 trials, 1707 cycles, 64 channels; fits ['pooled', 'tempo', '104-139 bpm', '158-167 bpm', '174-188 bpm', '198-212 bpm']
+  pooled       dec +0.119 +0.125  p_off 0.022 0.016  p_four 0.031 0.022  area p 0.063 0.907  -> beat-locked structure, no ring
+  tempo        dec +0.195 +0.125  p_off 0.001 0.020  p_four 0.003 0.028  area p 0.304 0.600  -> beat-locked structure, no ring
+  104-139 bpm  dec +0.287 +0.226  p_off 0.020 0.057  p_four 0.007 0.035  area p 0.274 0.290  -> nothing beat-locked detected
+  158-167 bpm  dec +0.114 +0.201  p_off 0.158 0.048  p_four 0.143 0.053  area p 0.360 0.127  -> nothing beat-locked detected
+  174-188 bpm  dec +0.243 +0.204  p_off 0.019 0.038  p_four 0.017 0.038  area p 0.494 0.629  -> beat-locked structure, no ring
+  198-212 bpm  dec +0.230 +0.047  p_off 0.034 0.307  p_four 0.027 0.318  area p 0.417 0.931  -> nothing beat-locked detected
+  latency: tau 135 ms (95% CI 15 to 234), R 0.72 vs 0.66 at 0; p_tempo 0.238, p_locked 0.015
+=== tempo P11
+P11: 59 trials, 1707 cycles, 62 channels; fits ['pooled', 'tempo', '104-139 bpm', '158-167 bpm', '174-188 bpm', '198-212 bpm']
+  pooled       dec +0.183 +0.127  p_off 0.005 0.031  p_four 0.004 0.032  area p 0.133 0.298  -> beat-locked structure, no ring
+  tempo        dec +0.114 +0.162  p_off 0.047 0.006  p_four 0.039 0.013  area p 0.719 0.361  -> beat-locked structure, no ring
+  104-139 bpm  dec -0.031 +0.041  p_off 0.594 0.385  p_four 0.590 0.385  area p 0.441 0.495  -> nothing beat-locked detected
+  158-167 bpm  dec +0.162 +0.315  p_off 0.037 0.010  p_four 0.043 0.007  area p 0.609 0.296  -> beat-locked structure, no ring
+  174-188 bpm  dec +0.062 +0.114  p_off 0.326 0.193  p_four 0.311 0.180  area p 0.748 0.600  -> nothing beat-locked detected
+  198-212 bpm  dec +0.125 +0.129  p_off 0.167 0.116  p_four 0.167 0.134  area p 0.847 0.453  -> nothing beat-locked detected
+  latency: tau -95 ms (95% CI -300 to 386), R 0.85 vs 0.83 at 0; p_tempo 0.448, p_locked 0.005
+=== tempo P12
+P12: 59 trials, 1707 cycles, 62 channels; fits ['pooled', 'tempo', '104-139 bpm', '158-167 bpm', '174-188 bpm', '198-212 bpm']
+  pooled       dec +0.227 +0.217  p_off 0.001 0.001  p_four 0.001 0.001  area p 0.415 0.941  -> beat-locked structure, no ring
+  tempo        dec +0.183 +0.109  p_off 0.002 0.027  p_four 0.001 0.025  area p 0.791 0.097  -> beat-locked structure, no ring
+  104-139 bpm  dec +0.234 +0.260  p_off 0.033 0.029  p_four 0.034 0.018  area p 0.509 0.310  -> beat-locked structure, no ring
+  158-167 bpm  dec +0.316 +0.323  p_off 0.001 0.005  p_four 0.001 0.004  area p 0.592 0.061  -> beat-locked structure, no ring
+  174-188 bpm  dec +0.131 +0.220  p_off 0.119 0.020  p_four 0.118 0.031  area p 0.984 0.532  -> nothing beat-locked detected
+  198-212 bpm  dec +0.060 -0.051  p_off 0.307 0.746  p_four 0.312 0.725  area p 0.542 0.440  -> nothing beat-locked detected
+  latency: tau 168 ms (95% CI 103 to 242), R 0.79 vs 0.65 at 0; p_tempo 0.091, p_locked 0.005
+=== tempo P13
+P13: 59 trials, 1707 cycles, 63 channels; fits ['pooled', 'tempo', '104-139 bpm', '158-167 bpm', '174-188 bpm', '198-212 bpm']
+  pooled       dec +0.120 +0.092  p_off 0.012 0.054  p_four 0.013 0.039  area p 0.085 0.243  -> nothing beat-locked detected
+  tempo        dec +0.066 +0.080  p_off 0.103 0.085  p_four 0.105 0.072  area p 0.260 0.484  -> nothing beat-locked detected
+  104-139 bpm  dec +0.078 +0.211  p_off 0.280 0.036  p_four 0.258 0.052  area p 0.257 0.091  -> nothing beat-locked detected
+  158-167 bpm  dec +0.023 +0.055  p_off 0.372 0.306  p_four 0.375 0.320  area p 0.500 0.736  -> nothing beat-locked detected
+  174-188 bpm  dec -0.092 +0.153  p_off 0.814 0.105  p_four 0.786 0.091  area p 0.422 0.520  -> nothing beat-locked detected
+  198-212 bpm  dec +0.191 +0.045  p_off 0.043 0.308  p_four 0.037 0.302  area p 0.238 0.385  -> nothing beat-locked detected
+  latency: tau -231 ms (95% CI -300 to 600), R 0.58 vs 0.45 at 0; p_tempo 0.239, p_locked 0.164
+=== tempo P14
+P14: 59 trials, 1707 cycles, 62 channels; fits ['pooled', 'tempo', '104-139 bpm', '158-167 bpm', '174-188 bpm', '198-212 bpm']
+  pooled       dec +0.301 +0.184  p_off 0.001 0.003  p_four 0.001 0.003  area p 0.028 0.073  -> beat-locked structure, no ring
+  tempo        dec +0.219 +0.207  p_off 0.001 0.001  p_four 0.001 0.002  area p 0.109 0.058  -> beat-locked structure, no ring
+  104-139 bpm  dec +0.286 +0.357  p_off 0.013 0.003  p_four 0.015 0.004  area p 0.253 0.000  -> beat-locked structure, no ring
+  158-167 bpm  dec +0.249 +0.277  p_off 0.007 0.032  p_four 0.011 0.024  area p 0.181 0.443  -> beat-locked structure, no ring
+  174-188 bpm  dec +0.021 +0.115  p_off 0.402 0.200  p_four 0.436 0.198  area p 0.842 0.460  -> nothing beat-locked detected
+  198-212 bpm  dec +0.275 +0.183  p_off 0.011 0.032  p_four 0.012 0.036  area p 0.011 0.087  -> beat-locked structure, no ring
+  latency: tau 155 ms (95% CI 77 to 329), R 0.86 vs 0.73 at 0; p_tempo 0.012, p_locked 0.005

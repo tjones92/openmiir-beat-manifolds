@@ -1,0 +1,170 @@
+P01 cond 2: 60 trials, 0 skipped (0.3 min)
+P04 cond 2: 60 trials, 0 skipped (0.3 min)
+P05 cond 2: 60 trials, 0 skipped (0.3 min)
+P06 cond 2: 60 trials, 0 skipped (0.5 min)
+P07 cond 2: 60 trials, 0 skipped (0.4 min)
+P09 cond 2: 60 trials, 0 skipped (0.3 min)
+P11 cond 2: 60 trials, 0 skipped (0.3 min)
+P12 cond 2: 60 trials, 0 skipped (0.3 min)
+P13 cond 2: 60 trials, 0 skipped (0.3 min)
+P14 cond 2: 60 trials, 0 skipped (0.3 min)
+=== P01 c2 skip0
+  pooled       dec -0.049 -0.014  p_off 0.789 0.593  p_four 0.763 0.568  area p 0.643 0.172  -> nothing beat-locked detected
+  tempo        dec -0.077 -0.094  p_off 0.888 0.939  p_four 0.867 0.926  area p 0.623 0.266  -> nothing beat-locked detected
+  104-139 bpm  dec +0.076 +0.164  p_off 0.308 0.159  p_four 0.318 0.156  area p 0.660 0.250  -> nothing beat-locked detected
+  158-167 bpm  dec -0.149 -0.186  p_off 0.926 0.929  p_four 0.916 0.888  area p 0.627 0.249  -> nothing beat-locked detected
+  174-188 bpm  dec -0.066 -0.061  p_off 0.701 0.679  p_four 0.688 0.673  area p 0.520 0.654  -> nothing beat-locked detected
+  198-212 bpm  dec -0.045 -0.104  p_off 0.653 0.872  p_four 0.666 0.874  area p 0.334 0.316  -> nothing beat-locked detected
+  latency: tau 68 ms (95% CI -300 to 600), R 0.41 vs 0.39 at 0; p_tempo 0.714, p_locked 0.657
+=== P01 c2 skip4
+  pooled       dec +0.060 +0.006  p_off 0.188 0.444  p_four 0.195 0.494  area p 0.330 0.149  -> nothing beat-locked detected
+  tempo        dec -0.076 +0.032  p_off 0.894 0.279  p_four 0.892 0.341  area p 0.733 0.360  -> nothing beat-locked detected
+  104-139 bpm  dec +0.093 +0.185  p_off 0.234 0.096  p_four 0.250 0.107  area p 0.753 0.163  -> nothing beat-locked detected
+  158-167 bpm  dec -0.173 -0.072  p_off 0.944 0.697  p_four 0.955 0.717  area p 0.395 0.370  -> nothing beat-locked detected
+  174-188 bpm  dec -0.081 -0.118  p_off 0.746 0.837  p_four 0.727 0.810  area p 0.479 0.809  -> nothing beat-locked detected
+  198-212 bpm  dec -0.006 +0.108  p_off 0.539 0.123  p_four 0.537 0.158  area p 0.575 0.342  -> nothing beat-locked detected
+  latency: tau 62 ms (95% CI -300 to 600), R 0.46 vs 0.44 at 0; p_tempo 0.893, p_locked 0.453
+=== P04 c2 skip0
+  pooled       dec +0.003 +0.001  p_off 0.459 0.492  p_four 0.458 0.486  area p 0.754 0.677  -> nothing beat-locked detected
+  tempo        dec +0.125 +0.110  p_off 0.023 0.030  p_four 0.014 0.037  area p 0.298 0.447  -> beat-locked structure, no ring
+  104-139 bpm  dec +0.095 +0.246  p_off 0.235 0.026  p_four 0.220 0.026  area p 0.444 0.348  -> nothing beat-locked detected
+  158-167 bpm  dec +0.248 +0.187  p_off 0.009 0.060  p_four 0.011 0.060  area p 0.384 0.659  -> nothing beat-locked detected
+  174-188 bpm  dec +0.002 +0.006  p_off 0.496 0.469  p_four 0.488 0.481  area p 0.489 0.540  -> nothing beat-locked detected
+  198-212 bpm  dec +0.078 +0.090  p_off 0.244 0.164  p_four 0.221 0.153  area p 0.200 0.445  -> nothing beat-locked detected
+  latency: tau -250 ms (95% CI -300 to 600), R 0.48 vs 0.19 at 0; p_tempo 0.269, p_locked 0.438
+=== P04 c2 skip4
+  pooled       dec +0.074 +0.010  p_off 0.130 0.441  p_four 0.105 0.460  area p 0.493 0.729  -> nothing beat-locked detected
+  tempo        dec +0.088 +0.049  p_off 0.092 0.222  p_four 0.076 0.218  area p 0.631 0.841  -> nothing beat-locked detected
+  104-139 bpm  dec +0.178 +0.100  p_off 0.094 0.240  p_four 0.089 0.239  area p 0.692 0.789  -> nothing beat-locked detected
+  158-167 bpm  dec +0.218 +0.117  p_off 0.016 0.167  p_four 0.008 0.144  area p 0.643 0.689  -> nothing beat-locked detected
+  174-188 bpm  dec +0.089 -0.001  p_off 0.221 0.478  p_four 0.234 0.515  area p 0.375 0.646  -> nothing beat-locked detected
+  198-212 bpm  dec -0.061 +0.029  p_off 0.697 0.395  p_four 0.718 0.382  area p 0.268 0.591  -> nothing beat-locked detected
+  latency: tau -241 ms (95% CI -300 to 600), R 0.53 vs 0.30 at 0; p_tempo 0.181, p_locked 0.274
+=== P05 c2 skip0
+  pooled       dec +0.041 +0.011  p_off 0.251 0.410  p_four 0.262 0.439  area p 0.740 0.265  -> nothing beat-locked detected
+  tempo        dec +0.115 +0.052  p_off 0.044 0.178  p_four 0.038 0.194  area p 0.441 0.767  -> nothing beat-locked detected
+  104-139 bpm  dec -0.173 -0.200  p_off 0.922 0.941  p_four 0.928 0.947  area p 0.594 0.685  -> nothing beat-locked detected
+  158-167 bpm  dec +0.159 +0.049  p_off 0.082 0.287  p_four 0.068 0.273  area p 0.464 0.504  -> nothing beat-locked detected
+  174-188 bpm  dec +0.159 -0.012  p_off 0.103 0.540  p_four 0.110 0.545  area p 0.375 0.825  -> nothing beat-locked detected
+  198-212 bpm  dec +0.110 +0.116  p_off 0.176 0.125  p_four 0.194 0.120  area p 0.418 0.365  -> nothing beat-locked detected
+  latency: tau 600 ms (95% CI -300 to 600), R 0.56 vs 0.45 at 0; p_tempo 0.909, p_locked 0.985
+=== P05 c2 skip4
+  pooled       dec +0.049 -0.027  p_off 0.231 0.694  p_four 0.237 0.644  area p 0.557 0.548  -> nothing beat-locked detected
+  tempo        dec +0.108 +0.053  p_off 0.057 0.195  p_four 0.057 0.208  area p 0.394 0.265  -> nothing beat-locked detected
+  104-139 bpm  dec -0.140 -0.141  p_off 0.858 0.867  p_four 0.862 0.863  area p 0.501 0.527  -> nothing beat-locked detected
+  158-167 bpm  dec +0.054 +0.061  p_off 0.300 0.293  p_four 0.296 0.277  area p 0.426 0.368  -> nothing beat-locked detected
+  174-188 bpm  dec +0.200 +0.081  p_off 0.047 0.277  p_four 0.066 0.276  area p 0.512 0.168  -> nothing beat-locked detected
+  198-212 bpm  dec +0.158 +0.064  p_off 0.082 0.253  p_four 0.094 0.243  area p 0.192 0.383  -> nothing beat-locked detected
+  latency: tau 600 ms (95% CI -300 to 600), R 0.64 vs 0.38 at 0; p_tempo 0.730, p_locked 0.886
+=== P06 c2 skip0
+  pooled       dec -0.041 -0.071  p_off 0.764 0.875  p_four 0.764 0.883  area p 0.749 0.453  -> nothing beat-locked detected
+  tempo        dec +0.096 +0.091  p_off 0.031 0.057  p_four 0.029 0.059  area p 0.125 0.488  -> nothing beat-locked detected
+  104-139 bpm  dec -0.016 +0.000  p_off 0.583 0.501  p_four 0.535 0.482  area p 0.127 0.473  -> nothing beat-locked detected
+  158-167 bpm  dec +0.090 +0.121  p_off 0.127 0.118  p_four 0.127 0.115  area p 0.452 0.596  -> nothing beat-locked detected
+  174-188 bpm  dec -0.059 -0.002  p_off 0.713 0.493  p_four 0.724 0.552  area p 0.278 0.841  -> nothing beat-locked detected
+  198-212 bpm  dec +0.222 +0.124  p_off 0.022 0.093  p_four 0.012 0.094  area p 0.483 0.314  -> nothing beat-locked detected
+  latency: tau -300 ms (95% CI -300 to 600), R 0.30 vs 0.10 at 0; p_tempo 0.752, p_locked 0.920
+=== P06 c2 skip4
+  pooled       dec +0.007 -0.075  p_off 0.447 0.904  p_four 0.428 0.877  area p 0.504 0.495  -> nothing beat-locked detected
+  tempo        dec +0.086 +0.008  p_off 0.051 0.434  p_four 0.055 0.412  area p 0.487 0.555  -> nothing beat-locked detected
+  104-139 bpm  dec +0.023 -0.043  p_off 0.413 0.651  p_four 0.423 0.636  area p 1.000 0.559  -> nothing beat-locked detected
+  158-167 bpm  dec +0.045 -0.090  p_off 0.276 0.780  p_four 0.272 0.798  area p 0.068 0.578  -> nothing beat-locked detected
+  174-188 bpm  dec -0.050 +0.007  p_off 0.695 0.477  p_four 0.685 0.432  area p 0.525 0.679  -> nothing beat-locked detected
+  198-212 bpm  dec +0.215 +0.060  p_off 0.027 0.283  p_four 0.024 0.261  area p 0.522 0.318  -> nothing beat-locked detected
+  latency: tau -300 ms (95% CI -300 to 600), R 0.40 vs 0.03 at 0; p_tempo 0.542, p_locked 0.711
+=== P07 c2 skip0
+  pooled       dec -0.017 -0.079  p_off 0.628 0.901  p_four 0.628 0.902  area p 0.168 0.550  -> nothing beat-locked detected
+  tempo        dec -0.103 -0.131  p_off 0.966 0.981  p_four 0.964 0.990  area p 0.452 0.304  -> nothing beat-locked detected
+  104-139 bpm  dec +0.124 +0.087  p_off 0.124 0.195  p_four 0.137 0.222  area p 0.347 0.715  -> nothing beat-locked detected
+  158-167 bpm  dec -0.019 -0.155  p_off 0.602 0.920  p_four 0.597 0.920  area p 0.126 0.402  -> nothing beat-locked detected
+  174-188 bpm  dec -0.032 +0.106  p_off 0.599 0.157  p_four 0.617 0.191  area p 0.709 0.465  -> nothing beat-locked detected
+  198-212 bpm  dec -0.286 -0.237  p_off 0.993 0.989  p_four 0.988 0.994  area p 0.570 0.049  -> nothing beat-locked detected
+  latency: tau -297 ms (95% CI -300 to 600), R 0.73 vs 0.37 at 0; p_tempo 0.045, p_locked 0.020
+=== P07 c2 skip4
+  pooled       dec -0.018 -0.009  p_off 0.616 0.556  p_four 0.630 0.555  area p 0.473 0.593  -> nothing beat-locked detected
+  tempo        dec -0.100 -0.096  p_off 0.970 0.941  p_four 0.970 0.956  area p 0.537 0.720  -> nothing beat-locked detected
+  104-139 bpm  dec -0.038 -0.009  p_off 0.642 0.566  p_four 0.635 0.550  area p 0.433 0.495  -> nothing beat-locked detected
+  158-167 bpm  dec -0.110 -0.120  p_off 0.914 0.874  p_four 0.910 0.876  area p 0.536 0.371  -> nothing beat-locked detected
+  174-188 bpm  dec +0.162 +0.226  p_off 0.062 0.009  p_four 0.062 0.018  area p 0.493 0.696  -> nothing beat-locked detected
+  198-212 bpm  dec -0.247 -0.200  p_off 0.982 0.976  p_four 0.988 0.983  area p 0.554 0.888  -> nothing beat-locked detected
+  latency: tau -238 ms (95% CI -300 to 600), R 0.71 vs 0.47 at 0; p_tempo 0.133, p_locked 0.030
+=== P09 c2 skip0
+  pooled       dec -0.038 -0.017  p_off 0.743 0.607  p_four 0.743 0.645  area p 0.676 0.219  -> nothing beat-locked detected
+  tempo        dec +0.002 +0.021  p_off 0.497 0.352  p_four 0.472 0.349  area p 0.427 0.078  -> nothing beat-locked detected
+  104-139 bpm  dec +0.149 +0.103  p_off 0.093 0.172  p_four 0.096 0.187  area p 0.251 0.344  -> nothing beat-locked detected
+  158-167 bpm  dec +0.040 +0.136  p_off 0.331 0.079  p_four 0.300 0.064  area p 0.471 0.030  -> nothing beat-locked detected
+  174-188 bpm  dec -0.087 +0.006  p_off 0.784 0.457  p_four 0.786 0.465  area p 0.162 0.202  -> nothing beat-locked detected
+  198-212 bpm  dec -0.017 -0.039  p_off 0.557 0.672  p_four 0.562 0.665  area p 0.798 0.550  -> nothing beat-locked detected
+  latency: tau 412 ms (95% CI -300 to 600), R 0.43 vs 0.15 at 0; p_tempo 0.254, p_locked 0.483
+=== P09 c2 skip4
+  pooled       dec -0.110 -0.053  p_off 0.968 0.813  p_four 0.966 0.817  area p 0.287 0.966  -> nothing beat-locked detected
+  tempo        dec -0.066 +0.012  p_off 0.854 0.424  p_four 0.867 0.430  area p 0.756 0.319  -> nothing beat-locked detected
+  104-139 bpm  dec +0.137 +0.093  p_off 0.110 0.200  p_four 0.107 0.190  area p 0.684 0.500  -> nothing beat-locked detected
+  158-167 bpm  dec +0.053 +0.178  p_off 0.237 0.029  p_four 0.266 0.038  area p 0.423 0.033  -> nothing beat-locked detected
+  174-188 bpm  dec -0.121 +0.076  p_off 0.890 0.248  p_four 0.877 0.271  area p 0.432 0.610  -> nothing beat-locked detected
+  198-212 bpm  dec -0.193 -0.095  p_off 0.931 0.839  p_four 0.952 0.839  area p 0.918 0.621  -> nothing beat-locked detected
+  latency: tau 546 ms (95% CI -300 to 600), R 0.35 vs 0.16 at 0; p_tempo 0.611, p_locked 0.796
+=== P11 c2 skip0
+  pooled       dec -0.008 +0.065  p_off 0.558 0.161  p_four 0.507 0.168  area p 0.842 0.775  -> nothing beat-locked detected
+  tempo        dec -0.060 -0.031  p_off 0.829 0.689  p_four 0.852 0.696  area p 0.724 0.463  -> nothing beat-locked detected
+  104-139 bpm  dec -0.258 +0.011  p_off 0.977 0.481  p_four 0.982 0.474  area p 0.725 0.636  -> nothing beat-locked detected
+  158-167 bpm  dec +0.052 +0.029  p_off 0.310 0.393  p_four 0.315 0.411  area p 0.840 0.447  -> nothing beat-locked detected
+  174-188 bpm  dec -0.160 -0.167  p_off 0.925 0.904  p_four 0.927 0.906  area p 0.699 0.379  -> nothing beat-locked detected
+  198-212 bpm  dec -0.069 -0.017  p_off 0.716 0.574  p_four 0.711 0.587  area p 0.323 0.314  -> nothing beat-locked detected
+  latency: tau -300 ms (95% CI -300 to 600), R 0.42 vs 0.13 at 0; p_tempo 0.168, p_locked 0.642
+=== P11 c2 skip4
+  pooled       dec -0.102 +0.029  p_off 0.950 0.318  p_four 0.954 0.338  area p 0.804 0.730  -> nothing beat-locked detected
+  tempo        dec -0.113 -0.069  p_off 0.966 0.864  p_four 0.968 0.879  area p 0.536 0.676  -> nothing beat-locked detected
+  104-139 bpm  dec -0.037 -0.020  p_off 0.607 0.560  p_four 0.586 0.554  area p 0.746 0.786  -> nothing beat-locked detected
+  158-167 bpm  dec -0.013 -0.084  p_off 0.533 0.731  p_four 0.547 0.736  area p 0.463 0.606  -> nothing beat-locked detected
+  174-188 bpm  dec -0.170 -0.135  p_off 0.919 0.858  p_four 0.936 0.890  area p 0.589 0.519  -> nothing beat-locked detected
+  198-212 bpm  dec -0.196 -0.047  p_off 0.955 0.693  p_four 0.947 0.694  area p 0.391 0.359  -> nothing beat-locked detected
+  latency: tau -300 ms (95% CI -300 to 600), R 0.25 vs 0.15 at 0; p_tempo 0.474, p_locked 0.985
+=== P12 c2 skip0
+  pooled       dec +0.113 +0.115  p_off 0.020 0.024  p_four 0.030 0.027  area p 0.322 0.373  -> beat-locked structure, no ring
+  tempo        dec -0.030 +0.000  p_off 0.722 0.498  p_four 0.709 0.484  area p 0.502 0.436  -> nothing beat-locked detected
+  104-139 bpm  dec +0.036 +0.104  p_off 0.355 0.140  p_four 0.344 0.130  area p 0.411 0.217  -> nothing beat-locked detected
+  158-167 bpm  dec -0.008 -0.079  p_off 0.531 0.764  p_four 0.507 0.762  area p 0.441 0.751  -> nothing beat-locked detected
+  174-188 bpm  dec -0.038 +0.112  p_off 0.649 0.096  p_four 0.683 0.118  area p 0.911 0.771  -> nothing beat-locked detected
+  198-212 bpm  dec -0.062 -0.019  p_off 0.739 0.595  p_four 0.726 0.596  area p 0.260 0.511  -> nothing beat-locked detected
+  latency: tau -159 ms (95% CI -300 to 600), R 0.64 vs 0.57 at 0; p_tempo 0.345, p_locked 0.085
+=== P12 c2 skip4
+  pooled       dec +0.071 +0.080  p_off 0.090 0.070  p_four 0.105 0.091  area p 0.605 0.206  -> nothing beat-locked detected
+  tempo        dec +0.022 +0.003  p_off 0.333 0.479  p_four 0.345 0.476  area p 0.825 0.597  -> nothing beat-locked detected
+  104-139 bpm  dec +0.047 +0.016  p_off 0.324 0.417  p_four 0.348 0.448  area p 0.625 0.377  -> nothing beat-locked detected
+  158-167 bpm  dec +0.008 -0.051  p_off 0.459 0.682  p_four 0.475 0.693  area p 0.698 0.499  -> nothing beat-locked detected
+  174-188 bpm  dec +0.120 +0.127  p_off 0.091 0.092  p_four 0.091 0.098  area p 0.963 0.703  -> nothing beat-locked detected
+  198-212 bpm  dec -0.022 -0.014  p_off 0.568 0.569  p_four 0.571 0.569  area p 0.453 0.470  -> nothing beat-locked detected
+  latency: tau -101 ms (95% CI -300 to 600), R 0.66 vs 0.63 at 0; p_tempo 0.435, p_locked 0.085
+=== P13 c2 skip0
+  pooled       dec -0.052 -0.084  p_off 0.808 0.925  p_four 0.830 0.945  area p 0.493 0.797  -> nothing beat-locked detected
+  tempo        dec +0.046 +0.030  p_off 0.209 0.306  p_four 0.208 0.274  area p 0.205 0.206  -> nothing beat-locked detected
+  104-139 bpm  dec +0.123 -0.086  p_off 0.174 0.765  p_four 0.173 0.758  area p 0.652 0.249  -> nothing beat-locked detected
+  158-167 bpm  dec -0.079 -0.036  p_off 0.815 0.616  p_four 0.814 0.610  area p 0.246 0.325  -> nothing beat-locked detected
+  174-188 bpm  dec -0.036 -0.025  p_off 0.649 0.600  p_four 0.617 0.578  area p 0.624 0.466  -> nothing beat-locked detected
+  198-212 bpm  dec +0.205 +0.098  p_off 0.037 0.134  p_four 0.034 0.112  area p 0.120 0.437  -> nothing beat-locked detected
+  latency: tau 137 ms (95% CI -300 to 600), R 0.47 vs 0.43 at 0; p_tempo 0.839, p_locked 0.821
+=== P13 c2 skip4
+  pooled       dec -0.072 -0.077  p_off 0.882 0.897  p_four 0.903 0.893  area p 0.253 0.110  -> nothing beat-locked detected
+  tempo        dec -0.040 +0.008  p_off 0.763 0.453  p_four 0.771 0.478  area p 0.569 0.340  -> nothing beat-locked detected
+  104-139 bpm  dec +0.125 -0.021  p_off 0.143 0.596  p_four 0.109 0.577  area p 0.531 0.464  -> nothing beat-locked detected
+  158-167 bpm  dec -0.094 -0.091  p_off 0.839 0.779  p_four 0.851 0.785  area p 0.361 0.283  -> nothing beat-locked detected
+  174-188 bpm  dec -0.019 -0.005  p_off 0.578 0.531  p_four 0.580 0.508  area p 0.570 0.452  -> nothing beat-locked detected
+  198-212 bpm  dec -0.028 +0.060  p_off 0.604 0.232  p_four 0.605 0.266  area p 0.758 0.385  -> nothing beat-locked detected
+  latency: tau 124 ms (95% CI -300 to 600), R 0.49 vs 0.47 at 0; p_tempo 0.892, p_locked 0.881
+=== P14 c2 skip0
+  pooled       dec +0.076 -0.028  p_off 0.101 0.701  p_four 0.106 0.670  area p 0.659 0.425  -> nothing beat-locked detected
+  tempo        dec +0.029 +0.043  p_off 0.309 0.242  p_four 0.311 0.244  area p 0.409 0.297  -> nothing beat-locked detected
+  104-139 bpm  dec +0.112 +0.024  p_off 0.157 0.407  p_four 0.194 0.426  area p 0.466 0.407  -> nothing beat-locked detected
+  158-167 bpm  dec +0.096 +0.071  p_off 0.155 0.280  p_four 0.180 0.296  area p 0.118 0.268  -> nothing beat-locked detected
+  174-188 bpm  dec -0.092 +0.067  p_off 0.806 0.277  p_four 0.820 0.248  area p 0.478 0.579  -> nothing beat-locked detected
+  198-212 bpm  dec +0.015 +0.025  p_off 0.450 0.426  p_four 0.445 0.391  area p 0.880 0.343  -> nothing beat-locked detected
+  latency: tau -206 ms (95% CI -300 to 597), R 0.40 vs 0.28 at 0; p_tempo 0.675, p_locked 0.657
+=== P14 c2 skip4
+  pooled       dec +0.047 -0.042  p_off 0.226 0.768  p_four 0.220 0.759  area p 0.407 0.451  -> nothing beat-locked detected
+  tempo        dec +0.078 +0.056  p_off 0.089 0.195  p_four 0.093 0.173  area p 0.546 0.486  -> nothing beat-locked detected
+  104-139 bpm  dec +0.140 +0.047  p_off 0.126 0.343  p_four 0.139 0.355  area p 0.816 0.531  -> nothing beat-locked detected
+  158-167 bpm  dec +0.130 +0.239  p_off 0.083 0.022  p_four 0.094 0.027  area p 0.275 0.288  -> nothing beat-locked detected
+  174-188 bpm  dec +0.020 +0.006  p_off 0.428 0.469  p_four 0.428 0.499  area p 0.233 0.574  -> nothing beat-locked detected
+  198-212 bpm  dec +0.047 -0.010  p_off 0.344 0.557  p_four 0.338 0.541  area p 0.814 0.664  -> nothing beat-locked detected
+  latency: tau -65 ms (95% CI -300 to 592), R 0.39 vs 0.38 at 0; p_tempo 0.787, p_locked 0.741

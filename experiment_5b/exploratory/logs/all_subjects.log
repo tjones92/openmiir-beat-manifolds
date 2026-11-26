@@ -1,0 +1,135 @@
+=== P04
+P04: ICA 40 components, exclude [0, 3] (206 s)
+P04: 59 trials, 1 skipped (3.8 min)
+P04: 59 trials, 1707 cycles, 63 channels; fits ['pooled', 'tempo', '104-139 bpm', '158-167 bpm', '174-188 bpm', '198-212 bpm']
+  pooled       dec -0.079 -0.003  p_off 0.882 0.515  p_four 0.896 0.493  area p 0.683 0.738  -> nothing beat-locked detected
+  tempo        dec +0.010 +0.049  p_off 0.468 0.234  p_four 0.423 0.210  area p 0.648 0.526  -> nothing beat-locked detected
+  104-139 bpm  dec +0.103 -0.017  p_off 0.242 0.549  p_four 0.224 0.545  area p 0.499 0.634  -> nothing beat-locked detected
+  158-167 bpm  dec +0.076 +0.121  p_off 0.232 0.177  p_four 0.251 0.161  area p 0.680 0.273  -> nothing beat-locked detected
+  174-188 bpm  dec -0.034 +0.079  p_off 0.615 0.269  p_four 0.608 0.260  area p 0.632 0.433  -> nothing beat-locked detected
+  198-212 bpm  dec -0.056 +0.016  p_off 0.673 0.440  p_four 0.646 0.442  area p 0.293 0.737  -> nothing beat-locked detected
+  latency: tau -300 ms (95% CI -300 to 600), R 0.81 vs 0.48 at 0; p_tempo 0.004, p_locked 0.045
+=== P05
+  File "C:\Users\grohl\Documents\openmiir-project\.venv\Lib\site-packages\mne\filter.py", line 383, in _1d_overlap_filter
+    x_filtered = x_filtered[: n_x - 2 * n_edge].astype(x.dtype)
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 19.2 MiB for an array with shape (2521102,) and data type float64
+Traceback (most recent call last):
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 277, in <module>
+    run(ap.parse_args().subject)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 139, in run
+    channels, fs, stims, trials, blocks, group_names = load(subj)
+                                                       ~~~~^^^^^^
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 54, in load
+    d = np.load(OUT / "states" / f"{subj}.npz")
+  File "C:\Users\grohl\Documents\openmiir-project\.venv\Lib\site-packages\numpy\lib\_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\grohl\\Documents\\openmiir-project\\experiment_5b\\exploratory\\states\\P05.npz'
+=== P06
+P06: ICA 31 components, exclude [0, 4] (150 s)
+P06: 59 trials, 1 skipped (2.7 min)
+P06: 59 trials, 1707 cycles, 62 channels; fits ['pooled', 'tempo', '104-139 bpm', '158-167 bpm', '174-188 bpm', '198-212 bpm']
+  pooled       dec +0.020 +0.091  p_off 0.359 0.066  p_four 0.357 0.053  area p 0.840 0.890  -> nothing beat-locked detected
+  tempo        dec +0.012 +0.171  p_off 0.406 0.003  p_four 0.409 0.004  area p 0.358 0.775  -> nothing beat-locked detected
+  104-139 bpm  dec +0.164 +0.357  p_off 0.080 0.004  p_four 0.102 0.001  area p 0.290 0.657  -> nothing beat-locked detected
+  158-167 bpm  dec -0.088 +0.362  p_off 0.791 0.003  p_four 0.780 0.004  area p 0.695 0.726  -> nothing beat-locked detected
+  174-188 bpm  dec -0.118 -0.037  p_off 0.844 0.638  p_four 0.853 0.651  area p 0.639 0.412  -> nothing beat-locked detected
+  198-212 bpm  dec +0.148 +0.128  p_off 0.070 0.060  p_four 0.073 0.060  area p 0.204 0.691  -> nothing beat-locked detected
+  latency: tau 337 ms (95% CI -300 to 600), R 0.37 vs 0.27 at 0; p_tempo 0.782, p_locked 0.980
+=== P07
+P07: ICA 23 components, exclude [0, 3] (101 s)
+P07: 59 trials, 1 skipped (1.9 min)
+P07: 59 trials, 1707 cycles, 64 channels; fits ['pooled', 'tempo', '104-139 bpm', '158-167 bpm', '174-188 bpm', '198-212 bpm']
+  pooled       dec +0.142 +0.102  p_off 0.012 0.052  p_four 0.005 0.042  area p 0.170 0.208  -> nothing beat-locked detected
+  tempo        dec +0.175 +0.208  p_off 0.001 0.001  p_four 0.003 0.001  area p 0.207 0.369  -> beat-locked structure, no ring
+  104-139 bpm  dec +0.153 +0.211  p_off 0.105 0.052  p_four 0.108 0.049  area p 0.778 0.727  -> nothing beat-locked detected
+  158-167 bpm  dec +0.283 +0.479  p_off 0.002 0.001  p_four 0.005 0.001  area p 0.000 0.267  -> beat-locked structure, no ring
+  174-188 bpm  dec +0.101 +0.074  p_off 0.202 0.261  p_four 0.182 0.225  area p 0.251 0.703  -> nothing beat-locked detected
+  198-212 bpm  dec +0.108 +0.131  p_off 0.176 0.048  p_four 0.130 0.058  area p 0.210 0.246  -> nothing beat-locked detected
+  latency: tau 251 ms (95% CI 37 to 387), R 0.77 vs 0.52 at 0; p_tempo 0.007, p_locked 0.015
+=== P09
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\extract.py", line 40, in __init__
+    raise ValueError("Scalp channels differ from the ICA channel set")
+ValueError: Scalp channels differ from the ICA channel set
+Traceback (most recent call last):
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 277, in <module>
+    run(ap.parse_args().subject)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 139, in run
+    channels, fs, stims, trials, blocks, group_names = load(subj)
+                                                       ~~~~^^^^^^
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 54, in load
+    d = np.load(OUT / "states" / f"{subj}.npz")
+  File "C:\Users\grohl\Documents\openmiir-project\.venv\Lib\site-packages\numpy\lib\_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\grohl\\Documents\\openmiir-project\\experiment_5b\\exploratory\\states\\P09.npz'
+=== P11
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\extract.py", line 40, in __init__
+    raise ValueError("Scalp channels differ from the ICA channel set")
+ValueError: Scalp channels differ from the ICA channel set
+Traceback (most recent call last):
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 277, in <module>
+    run(ap.parse_args().subject)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 139, in run
+    channels, fs, stims, trials, blocks, group_names = load(subj)
+                                                       ~~~~^^^^^^
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 54, in load
+    d = np.load(OUT / "states" / f"{subj}.npz")
+  File "C:\Users\grohl\Documents\openmiir-project\.venv\Lib\site-packages\numpy\lib\_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\grohl\\Documents\\openmiir-project\\experiment_5b\\exploratory\\states\\P11.npz'
+=== P12
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\extract.py", line 40, in __init__
+    raise ValueError("Scalp channels differ from the ICA channel set")
+ValueError: Scalp channels differ from the ICA channel set
+Traceback (most recent call last):
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 277, in <module>
+    run(ap.parse_args().subject)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 139, in run
+    channels, fs, stims, trials, blocks, group_names = load(subj)
+                                                       ~~~~^^^^^^
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 54, in load
+    d = np.load(OUT / "states" / f"{subj}.npz")
+  File "C:\Users\grohl\Documents\openmiir-project\.venv\Lib\site-packages\numpy\lib\_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\grohl\\Documents\\openmiir-project\\experiment_5b\\exploratory\\states\\P12.npz'
+=== P13
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\extract.py", line 40, in __init__
+    raise ValueError("Scalp channels differ from the ICA channel set")
+ValueError: Scalp channels differ from the ICA channel set
+Traceback (most recent call last):
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 277, in <module>
+    run(ap.parse_args().subject)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 139, in run
+    channels, fs, stims, trials, blocks, group_names = load(subj)
+                                                       ~~~~^^^^^^
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 54, in load
+    d = np.load(OUT / "states" / f"{subj}.npz")
+  File "C:\Users\grohl\Documents\openmiir-project\.venv\Lib\site-packages\numpy\lib\_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\grohl\\Documents\\openmiir-project\\experiment_5b\\exploratory\\states\\P13.npz'
+=== P14
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\extract.py", line 40, in __init__
+    raise ValueError("Scalp channels differ from the ICA channel set")
+ValueError: Scalp channels differ from the ICA channel set
+Traceback (most recent call last):
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 277, in <module>
+    run(ap.parse_args().subject)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 139, in run
+    channels, fs, stims, trials, blocks, group_names = load(subj)
+                                                       ~~~~^^^^^^
+  File "C:\Users\grohl\Documents\openmiir-project\experiment_5b\explore_tempo.py", line 54, in load
+    d = np.load(OUT / "states" / f"{subj}.npz")
+  File "C:\Users\grohl\Documents\openmiir-project\.venv\Lib\site-packages\numpy\lib\_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\grohl\\Documents\\openmiir-project\\experiment_5b\\exploratory\\states\\P14.npz'

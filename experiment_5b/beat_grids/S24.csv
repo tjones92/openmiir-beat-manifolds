@@ -1,0 +1,25 @@
+beat_index,time_s,is_music,is_boundary,verified,annotation_source
+0,0.0,0,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+1,0.41313,0,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+2,0.841684,0,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+3,1.26827,0,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+4,1.694856,0,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+5,2.120704,0,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+6,2.55344,0,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+7,2.9847,0,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+8,3.364589,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+9,3.840001,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+10,4.272607,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+11,4.705213,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+12,5.137819,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+13,5.544572,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+14,5.951325,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+15,6.400001,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+16,6.816002,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+17,7.264183,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+18,7.712364,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+19,8.13053,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+20,8.578219,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+21,9.014098,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+22,9.43705,1,0,1,midi:S24 - Eine kleine Nachtmusic.mid
+23,9.860002,0,1,1,midi:S24 - Eine kleine Nachtmusic.mid

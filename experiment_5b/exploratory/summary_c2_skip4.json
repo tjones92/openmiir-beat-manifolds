@@ -1,0 +1,120 @@
+{
+  "primary: held-out participants (P01 excluded; discovery subject)": {
+    "participants": [
+      "P09",
+      "P11",
+      "P12",
+      "P13",
+      "P14"
+    ],
+    "H1_tempo_minus_pooled_z": {
+      "n": 5,
+      "positive": 3,
+      "median": 0.9183622360494168,
+      "wilcoxon_p": 0.40625,
+      "sign_p": 0.5
+    },
+    "H2_158_minus_other_groups_z": {
+      "n": 5,
+      "positive": 3,
+      "median": 0.5078321148828645,
+      "wilcoxon_p": 0.3125,
+      "sign_p": 0.5
+    },
+    "H3_latency_p_tempo_le_05": {
+      "count": 0,
+      "n": 5,
+      "binomial_p_vs_5pct": 1.0,
+      "tau_ms": [
+        546.0000000000007,
+        -300.0,
+        -100.99999999999982,
+        124.00000000000038,
+        -64.99999999999979
+      ]
+    },
+    "tempo_fit_decoding_passes_rule": 0,
+    "pooled_fit_decoding_passes_rule": 0,
+    "pooled_outcomes": {
+      "nothing beat-locked detected": 5
+    },
+    "tempo_outcomes": {
+      "nothing beat-locked detected": 5
+    },
+    "pooled_area_both_halves_pass": 0,
+    "tempo_area_both_halves_pass": 0,
+    "spearman_snr_vs_min_area_p": [
+      0.0,
+      1.0
+    ],
+    "best_group": {
+      "158-167_z": 2,
+      "104-139_z": 2,
+      "174-188_z": 1
+    },
+    "holm_adjusted_p": {
+      "H2": 0.9375,
+      "H1": 0.9375,
+      "H3": 1.0
+    }
+  },
+  "secondary: all participants incl. P01": {
+    "participants": [
+      "P09",
+      "P11",
+      "P12",
+      "P13",
+      "P14"
+    ],
+    "H1_tempo_minus_pooled_z": {
+      "n": 5,
+      "positive": 3,
+      "median": 0.9183622360494168,
+      "wilcoxon_p": 0.40625,
+      "sign_p": 0.5
+    },
+    "H2_158_minus_other_groups_z": {
+      "n": 5,
+      "positive": 3,
+      "median": 0.5078321148828645,
+      "wilcoxon_p": 0.3125,
+      "sign_p": 0.5
+    },
+    "H3_latency_p_tempo_le_05": {
+      "count": 0,
+      "n": 5,
+      "binomial_p_vs_5pct": 1.0,
+      "tau_ms": [
+        546.0000000000007,
+        -300.0,
+        -100.99999999999982,
+        124.00000000000038,
+        -64.99999999999979
+      ]
+    },
+    "tempo_fit_decoding_passes_rule": 0,
+    "pooled_fit_decoding_passes_rule": 0,
+    "pooled_outcomes": {
+      "nothing beat-locked detected": 5
+    },
+    "tempo_outcomes": {
+      "nothing beat-locked detected": 5
+    },
+    "pooled_area_both_halves_pass": 0,
+    "tempo_area_both_halves_pass": 0,
+    "spearman_snr_vs_min_area_p": [
+      0.0,
+      1.0
+    ],
+    "best_group": {
+      "158-167_z": 2,
+      "104-139_z": 2,
+      "174-188_z": 1
+    },
+    "holm_adjusted_p": {
+      "H2": 0.9375,
+      "H1": 0.9375,
+      "H3": 1.0
+    }
+  }
+}

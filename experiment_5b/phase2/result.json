@@ -1,0 +1,81 @@
+{
+  "mode": "real",
+  "outcome": "nothing beat-locked detected",
+  "alpha": 0.05,
+  "rule_status": "FROZEN 2026-11-26 at the Phase 1 checkpoint (pipeline lp/laplacian/pca/all, three statistical changes, S01 and S02 kept; all approved by the user)",
+  "dry_run": null,
+  "trials": 59,
+  "cycles": 1707,
+  "p_values": {
+    "area_signflip": [
+      0.3742625737426257,
+      0.2632736726327367
+    ],
+    "decoding_offset": [
+      0.007992007992007992,
+      0.07492507492507493
+    ],
+    "decoding_fourier": [
+      0.007992007992007992,
+      0.07992007992007992
+    ]
+  },
+  "decisive": {
+    "area": [
+      0.011869058282444632,
+      0.03882788169322847
+    ],
+    "decoding": [
+      0.1896910718614518,
+      0.09834867057139987
+    ]
+  },
+  "null_decoding_95th": {
+    "offset": [
+      0.11682655543775732,
+      0.11488230558256816
+    ],
+    "fourier": [
+      0.1228567945752857,
+      0.11507449261361455
+    ]
+  },
+  "descriptive": {
+    "radius": [
+      0.29303619265556335,
+      0.32869336009025574
+    ],
+    "radius_over_fourier_floor": [
+      1.2097177138368989,
+      1.5745455171014227
+    ],
+    "axis_ratio": [
+      0.5754804015159607,
+      0.9174143671989441
+    ],
+    "winding": [
+      0.7078081965446472,
+      -1.5996956648223204e-08
+    ],
+    "rotation": [
+      0.1455933078946598,
+      0.37394265750404443
+    ],
+    "tempo_group_fits": {
+      "area": [
+        0.13175611647898164,
+        0.09523245601731253
+      ],
+      "area_signflip_p": [
+        0.31966803319668036,
+        0.37606239376062395
+      ],
+      "decoding": [
+        0.22246703332491613,
+        0.21680999802277462
+      ]
+    }
+  },
+  "units": "Laplacian units (arbitrary scale) for area and radius; decoding is mean cos(error)",
+  "minutes": 0.36200228532155354
+}

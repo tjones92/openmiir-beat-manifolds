@@ -1,0 +1,23 @@
+{
+  "raw": "../data/P01-raw.fif",
+  "ica": "../data/P01-ocular-ica.fif",
+  "midi": "../notes.mid",
+  "wav": "../audio/P01 S23_Star_Wars Theme.wav",
+  "grid_csv": "../beat_grids/S23.csv",
+  "wav_sha256": "5eafd7bbb5bcdae8022f2dd32d487e42b7e8b8d40abc399b86745e0aeeaa88df",
+  "cue_duration_s": 2.307,
+  "checkpoints_s": {"5": 2.895, "12": 6.956, "17": 9.828, "18": 10.385},
+  "first_music_beat": 4,
+  "boundary_beat": 19,
+  "phase_origin_beat": 5,
+  "sections": {"Early": [5, 10], "Middle": [11, 14], "Late": [15, 18]},
+  "filter_hz": [0.5, 30],
+  "ica_exclude": [0, 1],
+  "padding_s": 10,
+  "baseline_gap_s": 1.0,
+  "seed": 52301,
+  "surrogate_draws": 40,
+  "offset_draws": 200,
+  "phase_bins": 24,
+  "recurrence_stride": 4
+}

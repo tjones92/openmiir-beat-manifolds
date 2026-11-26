@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenMIIR · S23 trajectory player</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1040px;padding:20px;font:16px system-ui,sans-serif;color:#193044;background:#f7f9fa}h1{margin:.2em 0;font-size:1.65rem}p{margin:.5em 0}canvas{display:block;width:100%;height:clamp(300px,58vh,650px);background:#fff;border:1px solid #c9d6df;touch-action:none;cursor:grab}button,select,input{font:inherit}button,select{padding:5px 10px}.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0}#seek{flex:1;min-width:140px}output{font-variant-numeric:tabular-nums}#pulse{display:inline-block;width:12px;height:12px;border-radius:50%;background:#b2bdc3;margin-right:6px}small{color:#425d6c}
+</style><main>
+<h1>S23 listening trajectories</h1><p>P01 · Imperial March · Shared broadband PCA</p>
+<div class="controls"><label>Trial <select id="trial"></select></label><button id="play">Play</button><label><input type="checkbox" id="sound"> Play stimulus audio</label><button id="reset">Reset view</button></div>
+<canvas aria-label="Animated three-dimensional EEG trajectory; drag to rotate"></canvas>
+<div class="controls"><span id="pulse"></span><output id="status"></output></div>
+<label class="controls">Audio time <input id="seek" type="range" min="0" step=".002" value="0"></label>
+<small>Drag while paused to rotate. The axes share a fixed voltage scale. The trail spans the last 0.45 s. The gray cue precedes the music.</small>
+</main><audio id="audio" preload="auto" src="data:audio/wav;base64,__WAV__"></audio>
+<script>
+const data = __DATA__;
+const el = id => document.getElementById(id);
+const canvas = document.querySelector('canvas'), ctx = canvas.getContext('2d'), audio = el('audio');
+const trial=el('trial'), play=el('play'), seek=el('seek'), sound=el('sound');
+data.scores.forEach((_,i)=>trial.add(new Option(String(i+1),i)));
+seek.max=data.duration;
+let time=0, running=false, start=0, yaw=-.64, pitch=.42, drag=null, frame=0;
+function draw(){
+  const w=canvas.clientWidth,h=canvas.clientHeight,dpr=window.devicePixelRatio||1;
+  if(canvas.width!==Math.round(w*dpr)||canvas.height!==Math.round(h*dpr)){
+    canvas.width=Math.round(w*dpr); canvas.height=Math.round(h*dpr);
+  }
+  ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,w,h);
+  const scale=.40*Math.min(w,h)/data.limit;
+  function point(p){
+    const [x,y,z]=p, u=x*Math.cos(yaw)-y*Math.sin(yaw),v=x*Math.sin(yaw)+y*Math.cos(yaw);
+    return [w/2+u*scale,h/2-(z*Math.cos(pitch)-v*Math.sin(pitch))*scale];
+  }
+  function line(a,b,color,width){
+    ctx.beginPath(); ctx.moveTo(...point(a));ctx.lineTo(...point(b));ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke();
+  }
+  ctx.font='13px system-ui'; ctx.fillStyle='#39576a';
+  for(let k=0;k<3;k++){
+    const a=[0,0,0],b=[0,0,0];a[k]=-data.limit;b[k]=data.limit;
+    line(a,b,'#b2c2cc',1);
+    const [x,y]=point(b);ctx.fillText('PC'+(k+1)+' · '+data.variance[k]+'%',Math.min(w-84,x+3),y-3);
+  }
+  const trace=data.scores[Number(trial.value)],idx=Math.min(trace.length-1,Math.floor(time*data.fs));
+  let beat=-1;for(let k=0;k<data.grid.length;k++)if(time>=data.grid[k])beat=k;
+  const mapped=beat>=0&&beat<data.grid.length-1;
+  const phase=mapped?360*(time-data.grid[beat])/(data.grid[beat+1]-data.grid[beat]):NaN;
+  const color=beat<data.first?'#778690':'#176f89';
+  const lo=Math.max(0,idx-Math.round(.45*data.fs));
+  for(let i=lo+1;i<=idx;i++){
+    ctx.globalAlpha=.12+.88*(i-lo)/Math.max(1,idx-lo);line(trace[i-1],trace[i],color,2);
+  }
+  ctx.globalAlpha=1;ctx.beginPath();ctx.arc(...point(trace[idx]),5,0,Math.PI*2);ctx.fillStyle='#b34d21';ctx.fill();
+  el('status').textContent=time.toFixed(3)+' s   ·   '+(mapped?(beat<data.first?'Cue ':'Music ')+'beat '+beat+'   ·   '+Math.floor(phase)+'°':'Audio tail · outside mapped beats');
+  el('pulse').style.background=mapped&&time-data.grid[beat]<.08?'#e66a20':'#bdc8ce';
+  ctx.fillStyle='#456174';ctx.fillText('Axis tips ±'+data.limit.toFixed(0)+' µV',15,24);
+  seek.value=time;
+}
+function pause(){running=false;cancelAnimationFrame(frame);audio.pause();play.textContent='Play';}
+function tick(now){
+  if(!running)return;
+  time=Math.min(data.duration,sound.checked?audio.currentTime:(now-start)/1000);
+  draw();if(time>=data.duration-.001||sound.checked&&audio.ended)pause();else frame=requestAnimationFrame(tick);
+}
+play.onclick=async()=>{
+  if(running){pause();return;}
+  if(time>=data.duration-.002)time=0;
+  if(sound.checked){audio.currentTime=time;try{await audio.play();}catch(e){el('status').textContent=e.message;return;}}
+  start=performance.now()-time*1000;running=true;play.textContent='Pause';frame=requestAnimationFrame(tick);
+};
+seek.oninput=()=>{pause();time=Number(seek.value);draw();};
+sound.onchange=()=>{pause();draw();};trial.onchange=()=>{pause();time=0;draw();};
+el('reset').onclick=()=>{pause();yaw=-.64;pitch=.42;draw();};
+canvas.onpointerdown=e=>{if(running)return;canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY];};
+canvas.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.008;pitch+=(e.clientY-drag[1])*.008;drag=[e.clientX,e.clientY];draw();};
+canvas.onpointerup=canvas.onpointercancel=()=>{drag=null;};window.onresize=draw;draw();
+</script></html>

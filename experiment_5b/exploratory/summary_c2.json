@@ -1,0 +1,144 @@
+{
+  "primary: held-out participants (P01 excluded; discovery subject)": {
+    "participants": [
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P09",
+      "P11",
+      "P12",
+      "P13",
+      "P14"
+    ],
+    "H1_tempo_minus_pooled_z": {
+      "n": 9,
+      "positive": 6,
+      "median": 0.7029991736001291,
+      "wilcoxon_p": 0.248046875,
+      "sign_p": 0.25390625
+    },
+    "H2_158_minus_other_groups_z": {
+      "n": 9,
+      "positive": 6,
+      "median": 0.6551379320739419,
+      "wilcoxon_p": 0.125,
+      "sign_p": 0.25390625
+    },
+    "H3_latency_p_tempo_le_05": {
+      "count": 0,
+      "n": 9,
+      "binomial_p_vs_5pct": 1.0,
+      "tau_ms": [
+        -264.99999999999994,
+        600.0000000000008,
+        -300.0,
+        -256.99999999999994,
+        412.0000000000006,
+        -300.0,
+        -158.99999999999986,
+        137.0000000000004,
+        -205.99999999999991
+      ]
+    },
+    "tempo_fit_decoding_passes_rule": 1,
+    "pooled_fit_decoding_passes_rule": 1,
+    "pooled_outcomes": {
+      "nothing beat-locked detected": 8,
+      "beat-locked structure, no ring": 1
+    },
+    "tempo_outcomes": {
+      "nothing beat-locked detected": 8,
+      "beat-locked structure, no ring": 1
+    },
+    "pooled_area_both_halves_pass": 0,
+    "tempo_area_both_halves_pass": 0,
+    "spearman_snr_vs_min_area_p": [
+      -0.41666666666666663,
+      0.26458604674749636
+    ],
+    "best_group": {
+      "158-167_z": 3,
+      "104-139_z": 3,
+      "198-212_z": 2,
+      "174-188_z": 1
+    },
+    "holm_adjusted_p": {
+      "H2": 0.375,
+      "H1": 0.49609375,
+      "H3": 1.0
+    }
+  },
+  "secondary: all participants incl. P01": {
+    "participants": [
+      "P01",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P09",
+      "P11",
+      "P12",
+      "P13",
+      "P14"
+    ],
+    "H1_tempo_minus_pooled_z": {
+      "n": 10,
+      "positive": 6,
+      "median": 0.46090916581799807,
+      "wilcoxon_p": 0.2783203125,
+      "sign_p": 0.376953125
+    },
+    "H2_158_minus_other_groups_z": {
+      "n": 10,
+      "positive": 6,
+      "median": 0.6211676008063052,
+      "wilcoxon_p": 0.3125,
+      "sign_p": 0.376953125
+    },
+    "H3_latency_p_tempo_le_05": {
+      "count": 0,
+      "n": 10,
+      "binomial_p_vs_5pct": 1.0,
+      "tau_ms": [
+        114.00000000000038,
+        -264.99999999999994,
+        600.0000000000008,
+        -300.0,
+        -256.99999999999994,
+        412.0000000000006,
+        -300.0,
+        -158.99999999999986,
+        137.0000000000004,
+        -205.99999999999991
+      ]
+    },
+    "tempo_fit_decoding_passes_rule": 1,
+    "pooled_fit_decoding_passes_rule": 1,
+    "pooled_outcomes": {
+      "nothing beat-locked detected": 9,
+      "beat-locked structure, no ring": 1
+    },
+    "tempo_outcomes": {
+      "nothing beat-locked detected": 9,
+      "beat-locked structure, no ring": 1
+    },
+    "pooled_area_both_halves_pass": 0,
+    "tempo_area_both_halves_pass": 0,
+    "spearman_snr_vs_min_area_p": [
+      -0.3696969696969697,
+      0.29305007529282234
+    ],
+    "best_group": {
+      "158-167_z": 3,
+      "104-139_z": 3,
+      "174-188_z": 2,
+      "198-212_z": 2
+    },
+    "holm_adjusted_p": {
+      "H1": 0.8349609375,
+      "H2": 0.8349609375,
+      "H3": 1.0
+    }
+  }
+}

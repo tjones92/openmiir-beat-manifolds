@@ -1,0 +1,26 @@
+[
+ [
+  "bb",
+  "laplacian",
+  "pca",
+  "all"
+ ],
+ [
+  "lp",
+  "laplacian",
+  "jpca",
+  "all"
+ ],
+ [
+  "lp",
+  "laplacian",
+  "pca",
+  "all"
+ ],
+ [
+  "lp",
+  "average",
+  "pca",
+  "all"
+ ]
+]
