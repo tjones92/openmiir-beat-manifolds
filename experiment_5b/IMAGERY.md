@@ -18,7 +18,7 @@ Pooled imagery decoding z per participant (frozen window):
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 0.00 | 0.83 | 0.00 | −1.95 | −0.56 | −0.48 | 0.45 | **2.05** | −1.20 | 0.39 |
 
-Compare perception, where 4 of 5 v2 participants pass with z of 2.0–3.8.
+Compare perception, where 4 of 5 v2 participants pass with z of 2.0–3.8. With the same M2 test (one-sided Wilcoxon against 0, all 10 participants, corrected v1 inputs from `exploratory/summary_v1audio.csv`), perception decoding has median z 2.10, 10/10 positive, p = 0.001. This comparison was computed on 2026-12-04 for the brief.
 
 Tempo-group fits don't change the picture. The only z above 2 is P04 (2.65), which falls to 1.55 without the first 4 beats. The secondary run with metadata-estimated v1 shifts (`*_c2_v1cuefix`) also finds nothing in any v1 participant.
 

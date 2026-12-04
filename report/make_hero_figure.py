@@ -113,7 +113,7 @@ def panel_a(fig, gs, det, lay, a80_sep):
     ax.plot(med.amp, 100 * med["decoding only"], color=ORANGE, lw=1.2, ls=(0, (3, 2)), zorder=3,
             label="Medial: beat-locked")
     ax.plot(line.amp, 100 * line["area+decoding"], color=INK2, lw=0, marker="s", ms=5,
-            mec=SURFACE, mew=0.8, zorder=5, label="Line called a ring")
+            mec=SURFACE, mew=0.8, zorder=5, label="Linear control (FPR)")
     ax.set_xscale("log", base=2)
     ax.set_xticks([0.125, 0.25, 0.5, 1, 2, 4, 8])
     ax.set_xticklabels(["⅛", "¼", "½", "1", "2", "4", "8"])
@@ -121,8 +121,8 @@ def panel_a(fig, gs, det, lay, a80_sep):
     ax.set_ylim(-4, 128)
     ax.set_yticks([0, 20, 40, 60, 80, 100])
     ax.spines["left"].set_bounds(0, 100)
-    ax.set_ylabel("Called “ring present” (%)")
-    ax.set_xlabel("Planted signal, RMS radius (µV)")
+    ax.set_ylabel("Detection rate (%)")
+    ax.set_xlabel("Simulated source, RMS radius (µV)")
     grid_y(ax)
     ax.annotate(f"ring: 80% at {a80_sep:.2f} µV", xy=(a80_sep, 80), xytext=(1.05, 86),
                 color=INK, fontsize=7.3, va="bottom",
@@ -132,7 +132,7 @@ def panel_a(fig, gs, det, lay, a80_sep):
             transform=ax.transAxes, color=INK2, fontsize=6.8, ha="right", va="center")
     ax.legend(loc="upper left", ncol=2, handlelength=1.8, columnspacing=0.9, borderaxespad=0.0,
               bbox_to_anchor=(0.0, 1.01))
-    panel_letter(ax, "A", "Blind sensitivity on planted dipoles")
+    panel_letter(ax, "A", "Blind sensitivity on simulated dipoles")
 
     # A2: per-layout 80% threshold vs scalp axis ratio
     ax2 = fig.add_subplot(gs[1])
@@ -160,7 +160,7 @@ def panel_a(fig, gs, det, lay, a80_sep):
     ax2.set_yticklabels(["¼", "½", "1", "2", "4"])
     ax2.set_ylim(0.25, 8)
     ax2.set_xlim(0, 1)
-    ax2.set_xlabel("Scalp axis ratio of planted loop (minor / major)")
+    ax2.set_xlabel("Scalp axis ratio of simulated loop (minor / major)")
     ax2.set_ylabel("80% ring threshold (µV)")
     grid_y(ax2)
     ax2.text(0.885, 1.0, "Separated\n(20 layouts)", color=INK, fontsize=7, ha="center", va="bottom")
@@ -210,7 +210,7 @@ def panel_b(fig, gs, perc, imag):
         ax2.scatter(x + dx, p, s=26, color=col, edgecolor=SURFACE, lw=0.8, zorder=4)
     ax2.axhspan(0.004, 0.05, color="#f3f2ef", zorder=0)
     ax2.axhline(0.05, color=INK2, lw=0.8, ls=(0, (2, 2)), zorder=2)
-    ax2.text(x[-1] + 0.55, 0.035, "ring zone: both halves p ≤ 0.05", color=INK2, fontsize=6.8,
+    ax2.text(x[-1] + 0.55, 0.035, "p ≤ 0.05 in both halves", color=INK2, fontsize=6.8,
              ha="right", va="top")
     ax2.set_yscale("log")
     ax2.set_ylim(0.01, 1.05)

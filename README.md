@@ -102,7 +102,7 @@ All numbers use the corrected v1 inputs from §3.4.
 |---|---|---|
 | Ring (area test passes in both halves) | **0 / 10** | **0 / 10** |
 | Beat-locked structure, no ring | 5 / 10 (P07, P09, P11, P12, P14) | 1 / 10 (P12, z = 2.05; lost when the first 4 imagined beats are dropped) |
-| Decoding z across participants | v2 cohort mean 2.78; P12 and P14 ≈ 3.8 | median **0.00**; Wilcoxon p = 0.62 |
+| Decoding z across participants (N = 10; one-sided Wilcoxon vs. 0) | median **2.10**, 10/10 positive; p = 0.001 | median **0.00**, 5/10 positive; p = 0.62 |
 
 In perception, the response latency can be estimated in some participants. There it sits about 150–300 ms after the beat, in the auditory N1–P2 range and somewhat later. It is absent without sound.
 
